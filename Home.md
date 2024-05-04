@@ -6,4 +6,7 @@
 * [Phase IV](https://github.com/TCNJ-degoodj/project-group02/files/15210499/Phase.IV.pdf)
 
 ### Project Video Links
-* 
+* [Project Pitch](https://youtu.be/JRY6KBg3cnM)
+* [Final Presentation](https://youtu.be/q_fnruwKuS8)
+
+Note: Our final presentation video got corrupted so portions of the video are audio-only or video-only. 
