@@ -4,6 +4,7 @@
 * [Phase IIb](https://github.com/TCNJ-degoodj/project-group02/files/15210497/Phase.IIb.pdf)
 * [Phase III](https://github.com/TCNJ-degoodj/project-group02/files/15210498/Phase.III.pdf)
 * [Phase IV](https://github.com/TCNJ-degoodj/project-group02/files/15210499/Phase.IV.pdf)
+* [Final Report](https://github.com/TCNJ-degoodj/project-group02/files/15210661/CSC315-01.Group.2.Final.Report.pdf)
 
 ### Project Video Links
 * [Project Pitch](https://youtu.be/JRY6KBg3cnM)
